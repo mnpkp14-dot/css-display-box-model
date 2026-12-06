@@ -1,0 +1,74 @@
+.product-card {
+  background-color: white;
+  padding: 20px;
+  width: 350px;
+}
+
+.product-image {
+  width: 100%;
+}
+
+.label {
+  display: inline-block;
+  background-color: red;
+  color: white;
+  padding: 10px 15px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  height: 35px;
+}
+
+.product-link {
+  display: inline-block;
+  background-color: blue;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+/* Task2 */
+.gallery-item {
+  width: 250px;
+  display: inline-block;
+  background-color: white;
+  color: white;
+  padding: 10px;
+  margin: 15px;
+  border: 1px solid gray;
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  width: 100%;
+  display: block;
+}
+/* task3 */
+.header {
+  background-color: #222;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.logo {
+  color: white;
+}
+.navigation a {
+  display: inline-block;
+  padding: 12px 20px;
+  margin: 5px;
+  background-color: #444;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  width: 80px;
+  height: 20px;
+  text-align: center;
+}
+.navigation a:hover {
+  background-color: orange;
+}
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
